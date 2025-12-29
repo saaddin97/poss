@@ -1,0 +1,74 @@
+name: my_pos_system
+description: "A new Flutter project for POS system."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # --- واجهة المستخدم والخطوط ---
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  intl: ^0.20.2
+  font_awesome_flutter: ^10.7.0 # إضافة أيقونات احترافية للتقارير
+
+  # --- إدارة الحالة ---
+  provider: ^6.1.1
+
+  # --- قاعدة البيانات (محلي + شبكي) ---
+  drift: ^2.16.0
+  sqlite3_flutter_libs: ^0.5.20
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  
+  # المكتبات المطلوبة لربط الأجهزة (PostgreSQL)
+  postgres: ^2.6.1 
+  drift_postgres: ^0.1.0
+
+  # --- الرسوم البيانية والإحصائيات (التحديث الجديد) ---
+  fl_chart: ^0.70.0 # المكتبة الأساسية للرسوم البيانية
+
+  # --- العمليات الحسابية والملفات ---
+  decimal: ^2.3.0
+  share_plus: ^9.0.0
+  file_picker: ^8.0.0
+
+  # --- الطباعة والباركود و PDF ---
+  pdf: ^3.10.8
+  printing: ^5.11.1
+  barcode_widget: ^2.0.4
+  
+  # معالجة النصوص العربية
+  arabic_reshaper: any 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # أدوات بناء الكود
+  build_runner: ^2.4.8
+  drift_dev: ^2.16.0
+
+flutter:
+  uses-material-design: true
+
+  # --- تعريف الخطوط ---
+  # ملاحظة: تأكد من وجود المجلد والملفات في مسار المشروع
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+
+  assets:
+    - assets/fonts/
